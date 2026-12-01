@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crestline Barber Co. | Concept demo by Vantora Digital</title>
+<meta name="description" content="Concept website demo for a fictional Fort Worth barbershop, designed by Vantora Digital.">
+<style>
+:root{--ink:#16130f;--paper:#f4efe6;--brass:#b8893b;--muted:#6b6257;--line:#ddd3c3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+a{color:inherit}.demo{background:var(--ink);color:#f4efe6;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px}.demo a{color:#e8c682}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;flex-wrap:wrap;gap:12px}
+.logo{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:15px}.logo b{color:var(--brass)}
+nav a{font:15px system-ui,sans-serif;text-decoration:none;margin-left:18px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:56px 0 70px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1;margin:0 0 18px;letter-spacing:-.02em}
+.lead{font-size:20px;color:var(--muted);max-width:520px}
+.btn{display:inline-block;font:600 15px system-ui,sans-serif;background:var(--ink);color:var(--paper);padding:14px 24px;border-radius:4px;text-decoration:none;margin:10px 10px 0 0}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.pole{aspect-ratio:4/5;border-radius:6px;background:repeating-linear-gradient(135deg,#9e2b25 0 26px,#f4efe6 26px 52px,#1f3a63 52px 78px,#f4efe6 78px 104px);border:10px solid var(--ink);box-shadow:16px 16px 0 var(--brass)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.5vw,44px);margin:0 0 26px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 48px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px dotted #b9ad99}
+.item small{display:block;color:var(--muted);font:14px system-ui,sans-serif}
+.price{font-weight:700;white-space:nowrap}
+.barbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);padding:24px;border-radius:6px}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--brass);display:grid;place-items:center;font-size:24px;font-weight:700;margin-bottom:12px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;font-family:system-ui,sans-serif;font-size:15px}
+.info h3{font-family:Georgia,serif;font-size:20px;margin:0 0 8px}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:5px 0}
+.book{background:var(--ink);color:var(--paper);text-align:center;border-radius:8px;padding:56px 24px;margin:20px 0 64px}
+.book .btn{background:var(--brass);color:var(--ink)}
+footer{font:14px system-ui,sans-serif;color:var(--muted);padding:24px 0 40px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.pole{max-width:280px}nav a{margin:0 14px 0 0}}
+</style></head><body>
+<div class="demo">Concept demo by <a href="../../index.html">Vantora Digital</a>. Crestline Barber Co. is a fictional business; all details are placeholders.</div>
+<div class="wrap">
+<header><div class="logo"><b>Crestline</b> Barber Co.</div><nav><a href="#services">Services</a><a href="#barbers">Barbers</a><a href="#visit">Visit</a></nav></header>
+<div class="hero"><div><h1>Sharp cuts. No guesswork.</h1><p class="lead">A neighborhood barbershop for classic cuts, skin fades and hot-towel shaves. Book your chair in under a minute.</p><a class="btn" href="#book">Book an appointment</a><a class="btn alt" href="tel:+15555550142">Call the shop</a></div><div class="pole" role="img" aria-label="Barber pole stripes"></div></div>
+<section id="services"><h2>Services &amp; prices</h2><div class="menu">
+<div class="item"><div>Classic cut<small>Scissor or clipper, wash and style</small></div><div class="price">$30</div></div>
+<div class="item"><div>Skin fade<small>Detailed fade, line-up included</small></div><div class="price">$35</div></div>
+<div class="item"><div>Cut + beard<small>Full cut with beard shape and line-up</small></div><div class="price">$45</div></div>
+<div class="item"><div>Hot-towel shave<small>Straight razor, hot towels, balm</small></div><div class="price">$35</div></div>
+<div class="item"><div>Kids cut<small>Ages 12 and under</small></div><div class="price">$22</div></div>
+<div class="item"><div>Beard trim<small>Shape, line-up and oil</small></div><div class="price">$20</div></div>
+</div></section>
+<section id="barbers"><h2>Meet the barbers</h2><div class="barbers">
+<div class="card"><div class="avatar">M</div><h3>Marcus</h3><p>Fades and tapers. 9 years behind the chair.</p></div>
+<div class="card"><div class="avatar">D</div><h3>Diego</h3><p>Classic scissor cuts and hot-towel shaves.</p></div>
+<div class="card"><div class="avatar">J</div><h3>Jordan</h3><p>Beards, designs, and patient kids cuts.</p></div>
+</div></section>
+<section id="visit"><div class="info">
+<div><h3>Find us</h3><p>1200 Example Ave<br>Fort Worth, TX<br><a href="tel:+15555550142">(555) 555-0142</a></p><p>Free parking behind the shop. Walk-ins welcome when chairs are open.</p></div>
+<div class="hours"><h3>Hours</h3><div><span>Tue – Fri</span><span>9am – 7pm</span></div><div><span>Saturday</span><span>8am – 4pm</span></div><div><span>Sun – Mon</span><span>Closed</span></div></div>
+<div><h3>Good to know</h3><p>Arrive 5 minutes early. Running more than 10 minutes late? Call and we'll do our best to keep your spot.</p></div>
+</div></section>
+<div class="book" id="book"><h2>Ready for a fresh cut?</h2><p>Online booking connects to your existing system: Square, Booksy, Vagaro or Calendly.</p><a class="btn" href="#book">Book now</a></div>
+<footer>© Crestline Barber Co. (fictional) · Website concept by Vantora Digital</footer>
+</div></body></html>

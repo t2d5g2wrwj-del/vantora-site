@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saffron &amp; Ember Halal Grill | Concept demo by Vantora Digital</title>
+<meta name="description" content="Concept website demo for a fictional Fort Worth halal restaurant, designed by Vantora Digital.">
+<style>
+:root{--cream:#fbf5ec;--ink:#2a1a12;--ember:#c2410c;--saffron:#e9a23b;--muted:#7a6656;--line:#ecdcc6}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+a{color:inherit}.demo{background:var(--ink);color:var(--cream);font-size:13px;text-align:center;padding:8px 12px}.demo a{color:var(--saffron)}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:12px}
+.logo{font:700 22px Georgia,serif}.logo span{color:var(--ember)}
+nav a{text-decoration:none;color:var(--muted);margin-left:18px}
+.hero{border-radius:22px;padding:72px 40px;background:radial-gradient(circle at 85% 20%,var(--saffron),transparent 45%),linear-gradient(135deg,#3b1d10,#7c2d12);color:var(--cream);margin-bottom:10px}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border-radius:99px;padding:6px 14px;font-size:13px}
+h1{font:700 clamp(40px,7vw,72px)/1.02 Georgia,serif;margin:18px 0;max-width:720px}
+.hero p{font-size:19px;max-width:560px;opacity:.9}
+.btn{display:inline-block;background:var(--saffron);color:var(--ink);font-weight:700;padding:14px 24px;border-radius:99px;text-decoration:none;margin:12px 10px 0 0}
+.btn.alt{background:transparent;color:inherit;border:1.5px solid currentColor}
+section{padding:60px 0}h2{font:700 clamp(28px,4.5vw,42px) Georgia,serif;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 28px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 16px;font:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.dish{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;gap:14px}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:14px}.dish b{color:var(--ember);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.box h3{margin:0 0 8px;font-family:Georgia,serif}
+.hrs div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:5px 0}
+.cater{background:var(--ink);color:var(--cream);border-radius:22px;padding:50px 34px;text-align:center}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:30px 0 44px}
+@media(max-width:600px){.hero{padding:48px 22px}nav a{margin:0 14px 0 0}}
+</style></head><body>
+<div class="demo">Concept demo by <a href="../../index.html">Vantora Digital</a>. Saffron &amp; Ember is a fictional restaurant; menu and prices are placeholders.</div>
+<div class="wrap">
+<header><div class="logo">Saffron <span>&amp;</span> Ember</div><nav><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#catering">Catering</a></nav></header>
+<div class="hero"><span class="badge">100% halal · Charcoal grilled</span><h1>Fire-grilled halal, made fresh to order.</h1><p>Shawarma, kabobs and rice platters with house sauces. Dine in, pick up, or get it delivered.</p><a class="btn" href="#menu">See the menu</a><a class="btn alt" href="tel:+15555550177">Order by phone</a></div>
+<section id="menu"><h2>Menu</h2><p class="sub">Tap a category. Platters come with rice, salad and garlic sauce.</p>
+<div class="tabs" role="tablist"></div><div class="menu" id="dishes"></div></section>
+<section id="visit"><div class="cols">
+<div class="box"><h3>Location</h3><p>4400 Example Blvd<br>Fort Worth, TX</p><p><a href="tel:+15555550177">(555) 555-0177</a></p></div>
+<div class="box hrs"><h3>Hours</h3><div><span>Mon – Thu</span><span>11am – 10pm</span></div><div><span>Fri</span><span>2pm – 11pm</span></div><div><span>Sat – Sun</span><span>11am – 11pm</span></div></div>
+<div class="box"><h3>Halal standards</h3><p>All meat comes from certified halal suppliers. No pork or alcohol on the premises. Certificate available on request.</p></div>
+</div></section>
+<section id="catering"><div class="cater"><h2>Feeding a crowd?</h2><p>Trays for weddings, iftars, office lunches and masjid events, from 10 to 300 guests.</p><a class="btn" href="mailto:catering@example.com">Request a catering quote</a></div></section>
+<footer>© Saffron &amp; Ember Halal Grill (fictional) · Website concept by Vantora Digital</footer>
+</div>
+<script>
+const M={"Platters":[["Chicken shawarma platter","Marinated chicken, saffron rice, salad, garlic sauce","$13.99"],["Lamb kabob platter","Two charcoal-grilled lamb skewers","$17.99"],["Mixed grill","Chicken, beef kofta and lamb for two","$29.99"],["Falafel platter","Crispy falafel, hummus, tahini","$11.99"]],"Wraps":[["Chicken shawarma wrap","Pickles, fries and garlic sauce in saj bread","$9.49"],["Beef kofta wrap","Grilled kofta, onions, sumac","$10.49"],["Falafel wrap","Tahini, tomato, parsley","$8.49"]],"Sides":[["Hummus","With warm bread","$5.49"],["Seasoned fries","House spice","$3.99"],["Lentil soup","Cumin and lemon","$4.49"]],"Drinks & dessert":[["Mango lassi","Made fresh","$4.49"],["Mint lemonade","Blended with ice","$3.99"],["Baklava","Pistachio, two pieces","$3.99"]]};
+const tabs=document.querySelector('.tabs'),list=document.getElementById('dishes');
+function show(k){[...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.textContent===k));list.innerHTML=M[k].map(d=>`<div class="dish"><div><strong>${d[0]}</strong><p>${d[1]}</p></div><b>${d[2]}</b></div>`).join('')}
+Object.keys(M).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.setAttribute('role','tab');b.onclick=()=>show(k);tabs.appendChild(b)});show('Platters');
+</script></body></html>

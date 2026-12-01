@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Vantora Digital builds affordable, professional websites for Fort Worth small businesses. Free homepage mock-up, flat pricing, launch in days.">
+<title>Vantora Digital | Websites that mean business · Fort Worth, TX</title>
+<style>
+:root{color-scheme:dark;--bg:#090d16;--panel:#121a29;--muted:#aab9cf;--accent:#83a8ff;--line:#28364c;--ok:#5fe0a8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f7ff;font:16px/1.65 system-ui,-apple-system,sans-serif}
+a{color:inherit}header,main,footer{max-width:1120px;margin:auto;padding:24px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.brand{font-size:20px;letter-spacing:.12em;font-weight:800;text-decoration:none}.brand span{color:var(--accent)}
+nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center}nav a{text-decoration:none;color:var(--muted)}nav .cta{color:#080f20;background:#a5beff;padding:8px 14px;border-radius:8px;font-weight:700}
+section{padding:68px 0;border-bottom:1px solid var(--line)}
+.hero{padding:96px 0 80px;background:radial-gradient(ellipse at 80% 15%,#233c69 0%,transparent 55%)}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,84px);line-height:1.05;letter-spacing:-.06em;margin:16px 0;max-width:900px}
+h2{font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-.04em;margin:10px 0 22px}h3{margin:4px 0 10px}
+p{color:var(--muted);max-width:680px}
+.btn{display:inline-block;background:#a5beff;color:#080f20;padding:13px 22px;border-radius:8px;font-weight:750;text-decoration:none;margin:8px 8px 8px 0;border:0;font-size:16px;cursor:pointer}
+.secondary{background:transparent;color:#f5f7ff;border:1px solid var(--line)}
+.checks{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;color:var(--muted);font-size:15px}.checks span:before{content:"✓ ";color:var(--ok);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px}
+.card{background:var(--panel);padding:25px;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column}
+.card ul{padding-left:20px;color:var(--muted);flex:1}
+.featured{border-color:var(--accent)}.price{font-size:44px;letter-spacing:-.05em;font-weight:800}.price small{font-size:16px;color:var(--muted);letter-spacing:0;font-weight:500}
+.tag{font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.09em}
+.number{font-size:32px;color:var(--accent);font-weight:800}
+.care{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,#14213a,#121a29);border:1px solid var(--line);border-radius:18px;padding:34px;margin-top:26px}
+.shot{display:block;text-decoration:none;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.shot .thumb{height:170px;display:grid;place-items:center;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.shot .meta{padding:18px 20px}.shot .meta p{margin:4px 0 0;font-size:15px}
+.shot:hover{border-color:var(--accent)}
+.t1{background:repeating-linear-gradient(135deg,#9e2b25 0 18px,#f4efe6 18px 36px,#1f3a63 36px 54px,#f4efe6 54px 72px);color:#16130f}.t1 span{background:#f4efe6;padding:6px 12px;border-radius:6px}
+.t2{background:radial-gradient(circle at 70% 30%,rgba(62,224,208,.5),#0b0f14 60%);color:#eef4fa}
+.t3{background:radial-gradient(circle at 80% 20%,#e9a23b,transparent 50%),linear-gradient(135deg,#3b1d10,#7c2d12);color:#fbf5ec;font-family:Georgia,serif}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.member{display:flex;gap:22px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.photo{flex:none;width:112px;height:112px;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,#233c69,#121a29);border:2px solid var(--accent);display:grid;place-items:center;font-size:36px;font-weight:800;color:var(--accent)}
+.photo{position:relative}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.member h3{margin:6px 0 8px;font-size:22px}.member p{margin:0}
+@media(max-width:480px){.member{flex-direction:column;align-items:center;text-align:center}}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:650}details p{margin:10px 0 0}
+form{display:grid;gap:12px;max-width:620px}
+label{font-size:14px;color:var(--muted)}input,select,textarea{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;color:#f5f7ff;font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+footer{color:var(--muted);font-size:14px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:700px){header,main,footer{padding:18px}.hero{padding:60px 0}section{padding:44px 0}nav{gap:12px}.care,.row{grid-template-columns:1fr}}
+</style></head><body>
+<header><a class="brand" href="#"><span>V</span>ANTORA DIGITAL</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#team">Team</a><a href="#faq">FAQ</a><a class="cta" href="#mockup">Free mock-up</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">Independent web studio · Fort Worth, Texas</div><h1>Websites that mean business.</h1>
+<p>Professional, mobile-friendly websites for local businesses that are ready to turn Google searches into phone calls and bookings. Flat pricing, personal service, and you see your homepage before you pay a cent.</p>
+<a class="btn" href="#mockup">Get a free homepage mock-up</a><a class="btn secondary" href="#pricing">See pricing</a>
+<div class="checks"><span>Free mock-up first</span><span>Flat one-time price</span><span>Live in about a week</span><span>You own your site</span></div></section>
+
+<section id="services"><div class="eyebrow">What we do</div><h2>Make your business easier to find, trust and contact.</h2><div class="grid">
+<article class="card"><h3>Website design</h3><p>Clean, fast layouts built around your services, prices and the way your customers actually decide.</p></article>
+<article class="card"><h3>Local visibility</h3><p>Search basics, map embed and Google Business Profile alignment so nearby customers can find you.</p></article>
+<article class="card"><h3>Bookings &amp; inquiries</h3><p>Click-to-call, quote forms, and links to the booking tools you already use: Square, Booksy, Calendly and more.</p></article>
+</div></section>
+
+<section id="work"><div class="eyebrow">Work</div><h2>See what your site could look like.</h2>
+<p>These are concept builds for fictional businesses, made to show our style for common local industries. Click through: they work on your phone too.</p>
+<div class="grid">
+<a class="shot" href="demos/barbershop/index.html"><div class="thumb t1"><span>Crestline Barber Co.</span></div><div class="meta"><div class="tag">Concept · Barbershop</div><p>Service menu, barbers, hours and booking.</p></div></a>
+<a class="shot" href="demos/detailing/index.html"><div class="thumb t2">Glossline</div><div class="meta"><div class="tag">Concept · Mobile detailing</div><p>Packages, service area and quote requests.</p></div></a>
+<a class="shot" href="demos/restaurant/index.html"><div class="thumb t3">Saffron &amp; Ember</div><div class="meta"><div class="tag">Concept · Halal restaurant</div><p>Tabbed menu, hours, halal standards and catering.</p></div></a>
+</div></section>
+
+<section id="pricing"><div class="eyebrow">Simple pricing</div><h2>One flat price. No surprises.</h2><div class="grid">
+<article class="card"><h3>Starter</h3><div class="price">$199</div><p>Get online with confidence.</p><ul><li>One-page website</li><li>Mobile-friendly design</li><li>Contact and social links</li><li>One revision</li></ul><a class="btn secondary" href="#mockup" data-plan="Starter">Choose Starter</a></article>
+<article class="card featured"><div class="tag">Recommended</div><h3>Growth</h3><div class="price">$299</div><p>More room to tell your story.</p><ul><li>Up to three pages</li><li>Starter features</li><li>Basic SEO and map integration</li><li>Two revisions</li></ul><a class="btn" href="#mockup" data-plan="Growth">Choose Growth</a></article>
+<article class="card"><h3>Premium</h3><div class="price">$399</div><p>A more complete online presence.</p><ul><li>Up to five pages</li><li>Growth features</li><li>Supported booking integration</li><li>Additional customization</li><li>Three revisions</li></ul><a class="btn secondary" href="#mockup" data-plan="Premium">Choose Premium</a></article>
+</div>
+<div class="care"><div><div class="tag">Optional add-on</div><h2 style="margin-bottom:10px">Care Plan · $39/month</h2><p>Your site stays fast, current and working while you run your business. Cancel anytime.</p></div>
+<ul style="color:var(--muted)"><li>Hosting setup and management</li><li>Up to 30 minutes of edits each month (prices, hours, photos, specials)</li><li>Google Business Profile updates</li><li>Monthly uptime and broken-link check</li><li>Priority replies within 1 business day</li></ul></div>
+<p style="margin-top:22px">One-time design pricing. Domain names (typically $10–20/year) and any paid third-party tools are billed at cost if needed. 50% to start, 50% at launch. Scope confirmed in writing before work begins.</p></section>
+
+<section><div class="eyebrow">Our process</div><h2>From conversation to launch.</h2><div class="grid">
+<article class="card"><div class="number">01</div><h3>Free mock-up</h3><p>Tell us about your business. We design your homepage and send it to you. No charge, no obligation.</p></article>
+<article class="card"><div class="number">02</div><h3>Build</h3><p>Like it? Pick a package. We build the full site within the agreed scope and collect your feedback.</p></article>
+<article class="card"><div class="number">03</div><h3>Launch</h3><p>Approve the final version. We connect your domain and go live, usually within 5–10 business days.</p></article>
+</div></section>
+
+<section id="team"><div class="eyebrow">Meet the team</div><h2>Human-led. AI-assisted.</h2>
+<p>You deal with a real person from first conversation to launch. AI tools help us design and build faster, which is how we keep prices this low.</p>
+<div class="team">
+<article class="member"><div class="photo"><img src="team/adebisi.jpg" alt="Adebisi Adetunji, founder of Vantora Digital" width="112" height="112" onerror="this.remove()"><span aria-hidden="true">AA</span></div>
+<div><div class="tag">Founder &amp; CEO</div><h3>Adebisi Adetunji</h3><p>With a background in sales and a passion for entrepreneurship, Adebisi founded Vantora Digital to make professional websites accessible to Fort Worth small businesses. He handles every client relationship personally and approves every launch.</p></div></article>
+<article class="member"><div class="photo"><span aria-hidden="true">A</span></div>
+<div><div class="tag">AI operations partner</div><h3>Abby</h3><p>Vantora's AI assistant. Abby researches, drafts designs and builds pages so your mock-up arrives fast. Every design is reviewed by Adebisi before it reaches you.</p></div></article>
+</div></section>
+
+<section id="faq"><div class="eyebrow">FAQ</div><h2>Questions owners ask us.</h2>
+<details><summary>Is the mock-up really free?</summary><p>Yes. We design your homepage first so you can judge the work before paying anything. If it isn't right for you, you owe nothing.</p></details>
+<details><summary>How long does it take?</summary><p>Most Starter and Growth sites launch within 5–10 business days of receiving your content (logo, photos, services and prices).</p></details>
+<details><summary>Do I own the website?</summary><p>Yes. Once paid in full, the design and content are yours. Your domain is registered in your name.</p></details>
+<details><summary>What if I don't have photos or a logo?</summary><p>We can start with your existing social media photos and a clean text logo, then upgrade later.</p></details>
+<details><summary>Do I need the Care Plan?</summary><p>No. It's optional. Without it, you can make updates yourself or request one-off edits.</p></details>
+<details><summary>Who builds the sites?</summary><p>Vantora is founder-led and AI-assisted. Adebisi handles every client relationship and approves every launch; AI tools help us design and build faster, which keeps prices low.</p></details>
+</section>
+
+<section id="mockup"><div class="eyebrow">Let's work together</div><h2>Get your free homepage mock-up.</h2>
+<p>Fill this in and it opens a pre-written email to us. We reply within one business day.</p>
+<form id="lead"><div class="row"><div><label for="name">Your name</label><input id="name" required autocomplete="name"></div><div><label for="biz">Business name</label><input id="biz" required></div></div>
+<div class="row"><div><label for="type">Type of business</label><input id="type" placeholder="e.g. barbershop, detailing, restaurant"></div><div><label for="plan">Package interest</label><select id="plan"><option>Not sure yet</option><option>Starter</option><option>Growth</option><option>Premium</option></select></div></div>
+<div class="row"><div><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel"></div><div><label for="cur">Current website or social link</label><input id="cur" placeholder="optional"></div></div>
+<div><label for="goal">What should your website help you get more of?</label><textarea id="goal" rows="3" placeholder="calls, bookings, catering orders…"></textarea></div>
+<button class="btn" type="submit">Request my free mock-up</button></form></section>
+</main>
+<footer>© 2026 Vantora Digital · Fort Worth, Texas · <a href="mailto:AdebisiAdetunji18@outlook.com">AdebisiAdetunji18@outlook.com</a></footer>
+<script>
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('plan').value=a.dataset.plan}));
+document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();
+const body=`Name: ${v('name')}\nBusiness: ${v('biz')}\nType: ${v('type')}\nPackage: ${v('plan')}\nPhone: ${v('phone')}\nCurrent site/social: ${v('cur')}\nGoal: ${v('goal')}`;
+location.href='mailto:AdebisiAdetunji18@outlook.com?subject='+encodeURIComponent('Free mock-up request: '+v('biz'))+'&body='+encodeURIComponent(body)});
+</script>
+</body></html>

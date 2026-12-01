@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glossline Mobile Detailing | Concept demo by Vantora Digital</title>
+<meta name="description" content="Concept website demo for a fictional Fort Worth mobile detailing business, designed by Vantora Digital.">
+<style>
+:root{--bg:#0b0f14;--panel:#121922;--line:#223142;--text:#eef4fa;--muted:#93a4b6;--cyan:#3ee0d0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,sans-serif}
+a{color:inherit}.demo{background:var(--cyan);color:#04211e;font-size:13px;text-align:center;padding:8px 12px;font-weight:600}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}.logo span{color:var(--cyan)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+.hero{padding:70px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 -30% auto auto;width:520px;height:520px;background:radial-gradient(circle,rgba(62,224,208,.22),transparent 65%);pointer-events:none}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--cyan)}
+h1{font-size:clamp(40px,7vw,74px);line-height:1.02;letter-spacing:-.04em;margin:18px 0;max-width:820px}
+.lead{color:var(--muted);font-size:19px;max-width:600px}
+.btn{display:inline-block;background:var(--cyan);color:#04211e;font-weight:700;padding:14px 24px;border-radius:10px;text-decoration:none;margin:12px 10px 0 0}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:14px}.trust b{color:var(--text);font-size:22px;display:block}
+section{padding:66px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4.5vw,42px);letter-spacing:-.03em;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.pkg{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.pkg.hot{border-color:var(--cyan)}.tag{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.amt{font-size:40px;font-weight:800;letter-spacing:-.04em}.amt small{font-size:15px;color:var(--muted);font-weight:500}
+.pkg ul{padding-left:18px;color:var(--muted);flex:1}
+.steps{counter-reset:s}.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.step:before{counter-increment:s;content:"0" counter(s);color:var(--cyan);font-weight:800;font-size:24px}
+.area{display:flex;flex-wrap:wrap;gap:10px}.area span{border:1px solid var(--line);border-radius:99px;padding:6px 14px;color:var(--muted);font-size:14px}
+form{display:grid;gap:12px;max-width:560px}
+label{font-size:14px;color:var(--muted)}input,select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--text);font:inherit}
+footer{color:var(--muted);font-size:14px;padding:30px 0 44px;text-align:center}
+@media(max-width:600px){nav a{margin:0 14px 0 0}}
+</style></head><body>
+<div class="demo">Concept demo by <a href="../../index.html">Vantora Digital</a>. Glossline is a fictional business; prices and details are placeholders.</div>
+<div class="wrap">
+<header><div class="logo">Gloss<span>line</span></div><nav><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#quote">Get a quote</a></nav></header>
+<div class="hero"><span class="pill">Mobile detailing · We come to you</span><h1>Showroom shine in your own driveway.</h1><p class="lead">Interior deep cleans, exterior hand washes and ceramic protection at your home or office anywhere in Fort Worth.</p><a class="btn" href="#quote">Get a free quote</a><a class="btn alt" href="sms:+15555550188">Text us</a>
+<div class="trust"><div><b>Fully mobile</b>Water &amp; power on board</div><div><b>2–4 hrs</b>Typical appointment</div><div><b>Insured</b>Your vehicle is covered</div></div></div>
+<section id="packages"><h2>Packages</h2><p class="sub">Sedan pricing shown. SUVs and trucks add $20–40.</p><div class="grid">
+<div class="pkg"><div class="tag">Maintenance</div><h3>Express Wash</h3><div class="amt">$79</div><ul><li>Hand wash &amp; dry</li><li>Wheels and tires</li><li>Interior vacuum</li><li>Windows inside and out</li></ul><a class="btn alt" href="#quote">Book Express</a></div>
+<div class="pkg hot"><div class="tag">Most booked</div><h3>Full Detail</h3><div class="amt">$189</div><ul><li>Everything in Express</li><li>Seat shampoo or leather conditioning</li><li>Clay bar and spray sealant</li><li>Odor treatment</li></ul><a class="btn" href="#quote">Book Full Detail</a></div>
+<div class="pkg"><div class="tag">Protection</div><h3>Ceramic Coating</h3><div class="amt">$549<small> from</small></div><ul><li>Paint correction (1-step)</li><li>Multi-year ceramic coating</li><li>Wheels and glass coated</li></ul><a class="btn alt" href="#quote">Ask about Ceramic</a></div>
+</div></section>
+<section id="how"><h2>How it works</h2><p class="sub">Three steps, no waiting rooms.</p><div class="grid steps">
+<div class="step"><h3>Request a quote</h3><p>Tell us your vehicle and the package you want.</p></div>
+<div class="step"><h3>Pick a time</h3><p>We confirm by text, usually within the hour.</p></div>
+<div class="step"><h3>We show up</h3><p>You keep working. We leave your car spotless.</p></div>
+</div></section>
+<section><h2>Service area</h2><p class="sub">Free travel within these areas.</p><div class="area"><span>Downtown</span><span>Near Southside</span><span>TCU / Westcliff</span><span>Alliance</span><span>Keller</span><span>Benbrook</span><span>Saginaw</span></div></section>
+<section id="quote"><h2>Get a free quote</h2><p class="sub">Demo form: on a live site this sends straight to the owner's phone or email.</p>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! (demo only)'">
+<div><label for="n">Name</label><input id="n" required></div>
+<div><label for="p">Phone</label><input id="p" type="tel" required></div>
+<div><label for="v">Vehicle</label><input id="v" placeholder="e.g. 2021 Toyota RAV4"></div>
+<div><label for="k">Package</label><select id="k"><option>Express Wash</option><option selected>Full Detail</option><option>Ceramic Coating</option></select></div>
+<button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Request quote</button></form></section>
+<footer>© Glossline Mobile Detailing (fictional) · Website concept by Vantora Digital</footer>
+</div></body></html>
